@@ -1,0 +1,51 @@
+{
+  "width_px": 2160,
+  "height_px": 3840,
+  "assumed_horizontal_fov_deg": 60.0,
+  "reference_length_m": 4.5,
+  "assumed_focal_length_px": 1870.6148721743875,
+  "bands": {
+    "0–200 m": {
+      "reference_boxes": 65,
+      "tp": 1,
+      "fp": 787,
+      "fn": 64,
+      "detection_rate": 0.015384615384615385,
+      "precision": 0.0012690355329949238,
+      "false_alarms_per_min": 9080.76923076923,
+      "reference_tracks": 5,
+      "detected_tracks": 1,
+      "mean_time_to_detection_s": 0.2,
+      "estimated_reference_range_m": [
+        18.580967504931984,
+        72.79971450777053
+      ]
+    },
+    "200–400 m": {
+      "reference_boxes": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "detection_rate": null,
+      "precision": null,
+      "false_alarms_per_min": null,
+      "reference_tracks": 0,
+      "detected_tracks": 0,
+      "mean_time_to_detection_s": null,
+      "estimated_reference_range_m": null
+    },
+    "over 400 m": {
+      "reference_boxes": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "detection_rate": null,
+      "precision": null,
+      "false_alarms_per_min": null,
+      "reference_tracks": 0,
+      "detected_tracks": 0,
+      "mean_time_to_detection_s": null,
+      "estimated_reference_range_m": null
+    }
+  }
+}
